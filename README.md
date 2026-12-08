@@ -336,6 +336,11 @@ franklin  # launch the agent
 
 ---
 
+- [**IMBA Wallet Agent MCP & 40% RevShare CPA**](https://github.com/IMBAwallet/agent-mcp) - Official MIT Agent Skill & MCP server for prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards funded with USDT/TON/BTC
+  - 💰 **Monetize:** 40% lifetime revenue share affiliate program ([cpa.imbawallet.com](https://cpa.imbawallet.com/), S2S postbacks, USDT TRC-20 payouts from $50) + programmatic agent commerce
+
+---
+
 ## Airdrop Farming
 
 - [**MasterCryptoFarmBot**](https://github.com/masterking32/MasterCryptoFarmBot) ⭐ 241 - Foundation for building crypto farming and airdrop bots for Telegram-based games.
