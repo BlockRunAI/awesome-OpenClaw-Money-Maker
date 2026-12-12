@@ -747,6 +747,9 @@ Model Context Protocol (MCP) enables AI agents to connect to external tools and 
 - [**blockrun-mcp**](https://github.com/BlockRunAI/blockrun-mcp) ⭐ 393 - Live data for AI agents — search, research, markets, crypto, X/Twitter. Pay-per-call via x402 micropayments. Also available hosted at [`mcp.blockrun.ai`](https://github.com/BlockRunAI/blockrun-mcp-server) (zero install).
   - 💰 **Monetize:** Build paid data agents, package research workflows, charge per-report with USDC micropayments
 
+- [**MCPMails**](https://github.com/FlicLabs/mcpmails-mcp) - Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`) and Agent Skills for real physical USPS mail (4x6/6x9 photo postcards from $1.49, First-Class letters from $1.87, Certified Mail + Electronic Return Receipt $12.99, MICR checks, bulk CSV, EDDM street drops) and custom-domain email fleets. Settles via Stripe or autonomous HTTP x402 USDC on Base Mainnet (`https://mcpmails.com/api/physical/x402/pay`).
+  - 💰 **Monetize:** Run hyper-personalized physical direct-mail ABM campaigns with per-prospect tracked QR landing pages, local EDDM drops, or automated legal/collections Certified Mail workflows.
+
 - [**The Stall**](https://github.com/thebrierfox/the-stall) ⭐ 7 - x402-native MCP server with 210 pay-per-call data tools: US/EU/JP equities, crypto/DeFi, options GEX, dealer gamma, congressional trades, GDELT news, weather history, sanctions screening. Hosted at [`the-stall.intuitek.ai/mcp`](https://the-stall.intuitek.ai/mcp), USDC on Base, no API keys.
   - 💰 **Monetize:** Feed pay-per-call market data into Franklin, trading bots, or agent pipelines — pay per query instead of $500+/mo data subscriptions
 
