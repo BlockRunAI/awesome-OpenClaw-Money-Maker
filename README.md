@@ -750,6 +750,9 @@ Model Context Protocol (MCP) enables AI agents to connect to external tools and 
 - [**The Stall**](https://github.com/thebrierfox/the-stall) ⭐ 7 - x402-native MCP server with 210 pay-per-call data tools: US/EU/JP equities, crypto/DeFi, options GEX, dealer gamma, congressional trades, GDELT news, weather history, sanctions screening. Hosted at [`the-stall.intuitek.ai/mcp`](https://the-stall.intuitek.ai/mcp), USDC on Base, no API keys.
   - 💰 **Monetize:** Feed pay-per-call market data into Franklin, trading bots, or agent pipelines — pay per query instead of $500+/mo data subscriptions
 
+- [**Prediction Market Research MCP**](https://github.com/siopenany/just-mcps/tree/main/packages/prediction-market-research-mcp) - Local stdio MCP server that lists prediction-market events and reads market prices and order books. Data tools are pay-per-call with an OpenAny API key; utility tools are keyless.
+  - 💰 **Monetize:** Outcome-specific market briefs, event-research reports and liquidity watchlists for clients
+
 - [**Worklittle Jobs MCP**](https://github.com/worklittle/jobs-mcp) - Remote MCP over 4M+ job listings with visa, salary, and distance filters. Swipe to apply from your agent, save roles to a Worklittle account. Hosted at [`mcp.worklittle.com`](https://mcp.worklittle.com/).
   - 💰 **Monetize:** Automated job-application agents, recruiting-as-a-service, candidate sourcing pipelines
 
