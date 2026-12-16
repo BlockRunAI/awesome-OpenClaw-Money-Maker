@@ -208,6 +208,9 @@ franklin  # launch the agent
 - [**AlphaSift**](https://github.com/ZhuLinsen/alphasift) - Open-source multi-market equity screening CLI, local workbench UI, and 14-tool read-only STDIO MCP server with zero-lookahead walk-forward K-line replay and public T+N paper track record (Apache-2.0, no brokerage execution).
   - 💰 **Monetize:** Automated research-as-a-service briefings, custom multi-market screening pipelines, quantitative signal audits
 
+- [**web3-ai-trading-agent**](https://github.com/chainstacklabs/web3-ai-trading-agent) ⭐ 72 - Chainstack's step-by-step build of a local AI trading agent for ETH-USDC on Uniswap V4 (Base), from manual swaps to a fine-tuned model with GAN synthetic data, distillation and RL.
+  - 💰 **Monetize:** Run your own fine-tuned trading agent, custom agent development, AI trading education
+
 ### Solana Trading
 
 - [**Solana Trading Bot**](https://github.com/warp-id/solana-trading-bot) ⭐ 2.3k - Beta Solana trading bot. Sniper, swap, and automated trading.
@@ -227,6 +230,9 @@ franklin  # launch the agent
 
 - [**pumpclaw**](https://github.com/chainstacklabs/pumpclaw) ⭐ 7 - Chainstack's agent skill for pump.fun trading via [pumpfun-cli](https://github.com/chainstacklabs/pumpfun-cli). Buy, sell, launch tokens, manage wallets — with dry-run safety, slippage validation, and PumpSwap AMM migration. Works with OpenClaw, Claude Code, Cursor, Codex.
   - 💰 **Monetize:** Token trading profits, agent-driven launches, trading fee collection
+
+- [**pumpfun-bonkfun-bot**](https://github.com/chainstacklabs/pumpfun-bonkfun-bot) ⭐ 1.1k - Chainstack's Solana trading and sniping bot for pump.fun and Raydium LaunchLab (letsbonk.fun). Logs, blocks, Geyser or shreds listeners; time-based or take-profit/stop-loss exits.
+  - 💰 **Monetize:** Launch sniping profits, managed bot service
 
 ---
 
@@ -304,6 +310,9 @@ franklin  # launch the agent
 - [**Prediction Markets Trading Bot Toolkits**](https://github.com/HarrierOnChain/Prediction-Markets-Trading-Bot-Toolkits) ⭐ 427 - Production-grade Rust bots for Polymarket, Kalshi, and Limitless. 10 strategies on one execution core.
   - 💰 **Monetize:** Multi-venue strategy execution, bot licensing, managed trading
 
+- [**polyclaw**](https://github.com/chainstacklabs/polyclaw) ⭐ 366 - Chainstack's OpenClaw skill for trading Polymarket from chat. Browse markets, trade, track positions, and find hedges across related markets.
+  - 💰 **Monetize:** Agent-driven prediction market trading, hedged positions across related markets
+
 ### Arbitrage Bots
 
 - [**polymarket-arbitrage-trading-bot**](https://github.com/radioman/polymarket-arbitrage-trading-bot) ⭐ 517 - Arbitrage bot for BTC/ETH 5-minute Polymarket markets. Automated execution, real-time analytics, smart-wallet copy trading.
@@ -314,6 +323,9 @@ franklin  # launch the agent
 
 - [**prediction-market-arbitrage-bot**](https://github.com/realfishsam/prediction-market-arbitrage-bot) - Synthetic arbitrage (buy YES on one platform, NO on another).
   - 💰 **Monetize:** Arbitrage execution, managed arb service
+
+- [**polymarket-alpha-bot**](https://github.com/chainstacklabs/polymarket-alpha-bot) ⭐ 189 - Chainstack's Polymarket hedging-pair finder: finds pairs across correlated markets where one outcome implies another, prices them after fees, and trades them from a local dashboard.
+  - 💰 **Monetize:** Hedged-pair trading profits, ranked-pair signals
 
 ### Resources
 
