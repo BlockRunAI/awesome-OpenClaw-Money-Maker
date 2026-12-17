@@ -765,6 +765,9 @@ Model Context Protocol (MCP) enables AI agents to connect to external tools and 
 - [**Git-MCP**](https://github.com/idosal/git-mcp) ⭐ 8.4k - Free remote MCP server for any GitHub project. Eliminates code hallucinations with real repo context.
   - 💰 **Monetize:** Code accuracy services, developer tool integrations
 
+- [**RadarBG Agent Tools**](https://github.com/Radarbg/radar-mcp-server) - Hosted Streamable HTTP MCP server with 1,100+ deterministic finance, EU VAT/VIES, KYB/sanctions, SEPA/IBAN, e-invoice, HS-code, crypto/DeFi and OSINT tools at [`radarbg.com/mcp`](https://radarbg.com/mcp). Pay-per-call via x402 in USDC, or 100 free calls via `POST https://radarbg.com/api/trial-key`; zero install.
+  - 💰 **Monetize:** Sell paid compliance, invoicing, KYB and market-data lookups to agent workflows. Pay per call via x402 instead of building and maintaining data integrations
+
 ### Browser & Automation
 
 - [**Playwright MCP**](https://github.com/microsoft/playwright-mcp) ⭐ 36.6k - Microsoft's official Playwright MCP server. Full browser automation for AI agents.
