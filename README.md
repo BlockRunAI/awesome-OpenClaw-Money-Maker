@@ -413,6 +413,9 @@ franklin  # launch the agent
 - [**gpt-image2-ppt-skills**](https://github.com/JuneYaooo/gpt-image2-ppt-skills) ⭐ 1.2k - Clone any .pptx layout with GPT Image 2 and drop in your own content. 10 bundled styles, OpenClaw/Claude Code skill.
   - 💰 **Monetize:** Deck design service, template packs, pitch-deck-as-a-service
 
+- [**Maestro Video Skill**](https://github.com/AceDataCloud/Skills/tree/main/skills/maestro-video) - Turn a client-approved product brief into a narrated, captioned video draft with OpenClaw. Save the returned task ID, retrieve the completed draft, and check captions and product claims before delivery. Requires a metered Ace Data Cloud credential.
+  - 💰 **Monetize:** Offer one 15–30 second product explainer with one revision. Example flat quote: $30–$60 for the deliverable, with generation charges and review labor deducted to estimate the margin. See the [studio workflow guide (Chinese)](https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-business-guide) for the delivery and cost worksheet.
+
 ### YouTube Automation
 
 - [**gemini-youtube-automation**](https://github.com/ChaitanyaEswarRajeshJakki/gemini-youtube-automation) ⭐ 332 - Fully autonomous AI pipeline using Gemini to generate and upload educational videos to YouTube.
