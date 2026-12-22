@@ -694,6 +694,9 @@ Tools for deploying, hosting, monitoring, and securing OpenClaw AI agents in pro
 - [**BlockRunAI/socialclaw**](https://github.com/BlockRunAI/socialclaw) ⭐ 1 - X/Twitter intelligence + content optimization skill. Research accounts, track trends, draft algorithm-optimized posts, monitor engagement. Works with Claude Code, Codex, Gemini CLI, Cursor. $0.08/report via USDC micropayments.
   - 💰 **Monetize:** X/Twitter growth consulting, content strategy services, competitor analysis reports, influencer research packages
 
+- [**xianshe-earn**](https://github.com/515151580-afk/xianshe-earn-skill) - Zero-dependency Node.js stdio MCP server & OpenClaw Agent Skill (`@xianshe/mcp-auto-earn`, `packages/mcp-auto-earn`) to monetize idle NVIDIA/AMD GPUs, Apple Silicon Macs (M1–M4), and Linux servers via Xianshe AI compute network ([homepage](https://www.xianshe.com/suanli#agent)) — zero passwords required, 85°C hardware protection, instant Enterprise Alipay payouts from CNY 0.10.
+  - 💰 **Monetize:** Passive compute payouts from idle GPUs/Macs/Linux servers, automated compute monetization in OpenClaw workflows
+
 ---
 
 ## Workflow Automation
