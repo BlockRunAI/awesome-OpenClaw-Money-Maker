@@ -334,6 +334,9 @@ franklin  # launch the agent
 - [**BankrBot Skills**](https://github.com/BankrBot/skills) - OpenClaw skills for Polymarket betting, crypto trading, DeFi operations, leverage trading, portfolio management. Multi-chain: Base, Ethereum, Polygon, Solana.
   - 💰 **Monetize:** Sell skills on ClawHub, partner with exchanges for affiliate volume
 
+- [**TxGuard**](https://github.com/idioma/txguard) - Pre-sign transaction simulation, EIP-712 signature firewall, and token honeypot/approval screening skill (`/skill.md`, MCP, A2A) for autonomous DeFi agents across Base, Ethereum, Arbitrum, Optimism, Polygon, BSC, and Solana.
+  - 💰 **Monetize / Pricing:** Free keyless pre-sign checks; $0.01–$0.03 USDC on Base per full forensic/batch report via x402 (protects trading/yield bots from drainers and rug pulls)
+
 ---
 
 ## Airdrop Farming
