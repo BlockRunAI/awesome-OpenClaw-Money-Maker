@@ -435,6 +435,9 @@ franklin  # launch the agent
 - [**distribb-skill**](https://github.com/Bomx/distribb-skill) ⭐ 184 - AI-powered SEO skill for OpenClaw/Claude Code/Codex. Write with your own model, publish through a backlink network.
   - 💰 **Monetize:** SEO retainers, backlink packages, programmatic content sites
 
+- [**Publora skills**](https://github.com/publora/skills) - Nine agent skills for OpenClaw, Claude Code and Codex: eight draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram through the hosted Publora MCP server, and one reads LinkedIn post stats.
+  - 💰 **Monetize:** Run posting and scheduling for clients as a monthly managed service; Publora Pro costs $5.99 per connected account a month, so cost grows with each client's channels.
+
 ---
 
 ## AI Agent Frameworks
