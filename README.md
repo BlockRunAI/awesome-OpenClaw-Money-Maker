@@ -784,6 +784,9 @@ Model Context Protocol (MCP) enables AI agents to connect to external tools and 
 - [**Serena**](https://github.com/oraios/serena) ⭐ 28.7k - Coding agent toolkit with semantic retrieval and editing. Production-ready code intelligence.
   - 💰 **Monetize:** Code refactoring services, codebase analysis, developer tools
 
+- [**BaseGuard**](https://github.com/m-yusufuysal/x402) - Pay-per-call token, wallet, and transaction security oracle across 10 chains (Base, 8 EVM mainnets + Solana) with 68 x402 v2 endpoints ($0.001–$0.25 USDC), 42 Remote MCP tools (`https://baseguard.xyz/mcp`), free `/api/v1/lite` checks, and Ed25519 signed receipts.
+  - 💰 **Monetize:** Automated pre-trade rug/honeypot gating for trading bots, compliance screening services, 10% on-chain referral credits on referred x402 calls
+
 ---
 
 ## Research & Analysis
