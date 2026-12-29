@@ -765,6 +765,9 @@ Model Context Protocol (MCP) enables AI agents to connect to external tools and 
 - [**Git-MCP**](https://github.com/idosal/git-mcp) ⭐ 8.4k - Free remote MCP server for any GitHub project. Eliminates code hallucinations with real repo context.
   - 💰 **Monetize:** Code accuracy services, developer tool integrations
 
+- [**Magic Hour MCP**](https://github.com/magichourhq/magic-hour-mcp) - Official hosted MCP server for AI video, image, and audio generation and editing (image-to-video, text-to-video, lip sync, voice generation) via the Magic Hour API. Hosted at [`magichour.ai/mcp`](https://magichour.ai/mcp) (`https://mcp.magichour.ai/`, OAuth 2.1 or API key; usage-based credits with free signup credits).
+  - 💰 **Monetize:** Short-form video production services, creative agency asset automation, programmatic media workflows
+
 ### Browser & Automation
 
 - [**Playwright MCP**](https://github.com/microsoft/playwright-mcp) ⭐ 36.6k - Microsoft's official Playwright MCP server. Full browser automation for AI agents.
