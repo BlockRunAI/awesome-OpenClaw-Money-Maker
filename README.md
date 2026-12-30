@@ -694,6 +694,9 @@ Tools for deploying, hosting, monitoring, and securing OpenClaw AI agents in pro
 - [**BlockRunAI/socialclaw**](https://github.com/BlockRunAI/socialclaw) ⭐ 1 - X/Twitter intelligence + content optimization skill. Research accounts, track trends, draft algorithm-optimized posts, monitor engagement. Works with Claude Code, Codex, Gemini CLI, Cursor. $0.08/report via USDC micropayments.
   - 💰 **Monetize:** X/Twitter growth consulting, content strategy services, competitor analysis reports, influencer research packages
 
+- [**tubeagentkit/youtube-transcript-skills**](https://github.com/tubeagentkit/youtube-transcript-skills) ⭐ 42 - YouTube transcript skill for OpenClaw (via ClawHub), Claude Code, Cursor and Codex. Get transcripts, search YouTube, browse channels and playlists through the GetYouTubeTranscript API (paid, with a few free requests).
+  - 💰 **Monetize:** Repurpose client videos into blog posts and newsletters, video research for content services
+
 ---
 
 ## Workflow Automation
