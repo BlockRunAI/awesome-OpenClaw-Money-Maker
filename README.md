@@ -208,6 +208,9 @@ franklin  # launch the agent
 - [**AlphaSift**](https://github.com/ZhuLinsen/alphasift) - Open-source multi-market equity screening CLI, local workbench UI, and 14-tool read-only STDIO MCP server with zero-lookahead walk-forward K-line replay and public T+N paper track record (Apache-2.0, no brokerage execution).
   - 💰 **Monetize:** Automated research-as-a-service briefings, custom multi-market screening pipelines, quantitative signal audits
 
+- [**ThsFund-Skill**](https://github.com/Hithink-Tech-Org/ThsFund-Skill) ⭐ 112 - Official Tonghuashun iFund Agent Skill (`SKILL.md` + `aijijin-sdk` CLI) for China OTC mutual fund portfolio health checks, holding-period redemption-fee guards, and human-confirmed DCA execution.
+  - 💰 **Monetize:** Automated fee-aware mutual fund DCA workflows, portfolio monitoring tools, and personal wealth agent integrations
+
 ### Solana Trading
 
 - [**Solana Trading Bot**](https://github.com/warp-id/solana-trading-bot) ⭐ 2.3k - Beta Solana trading bot. Sniper, swap, and automated trading.
