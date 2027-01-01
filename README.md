@@ -753,6 +753,9 @@ Model Context Protocol (MCP) enables AI agents to connect to external tools and 
 - [**Worklittle Jobs MCP**](https://github.com/worklittle/jobs-mcp) - Remote MCP over 4M+ job listings with visa, salary, and distance filters. Swipe to apply from your agent, save roles to a Worklittle account. Hosted at [`mcp.worklittle.com`](https://mcp.worklittle.com/).
   - 💰 **Monetize:** Automated job-application agents, recruiting-as-a-service, candidate sourcing pipelines
 
+- [**Xanguard MCP**](https://github.com/xanguard-tech/xanguard-mcp-server) - MIT-licensed MCP server and Claude Skill for [Xanguard](https://xanguard.tech) sub-second Twitter/X WebSocket streaming, REST lookups, deleted-post recovery, image OCR, and live latency telemetry (199 ms 7-day B2B median at [`speed.json`](https://xanguard.tech/speed.json); zero-key latency tool via `npx -y github:xanguard-tech/xanguard-mcp-server`).
+  - 💰 **Monetize:** Feed sub-second breaking-news and KOL catalysts into prediction-market, crypto, or research agents on flat-rate plans (from $49/mo; 24-hour evaluation key available)
+
 - [**MindsDB**](https://github.com/mindsdb/mindshub) ⭐ 39.7k - Federated Query Engine for AI. The only MCP Server you'll ever need for database access.
   - 💰 **Monetize:** Data pipeline services, enterprise AI data integration, managed MindsDB hosting
 
